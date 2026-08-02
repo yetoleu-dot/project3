@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROJ</title>
+    <style>
+        body {
+            background-color: rgb(95, 127, 154);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: white; /* Белый цвет заголовка красиво смотрится на синем фоне */
+            margin-bottom: 30px;
+        }
+
+        /* Контейнер для таблицы */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 30px;
+            background-color: aliceblue;
+            border-radius: 12px;
+        }
+
+        /* Стилизация таблицы */
+        table {
+            width: 100%; /* Таблица растягивается по ширине контейнера */
+            border-collapse: collapse; /* Убирает двойные рамки */
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden; /* Чтобы скругление углов работало внутри таблицы */
+        }
+
+        /* Шапка таблицы */
+        th {
+            background-color: #34495e;
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 14px;
+            letter-spacing: 0.5px;
+            padding: 14px 20px;
+        }
+
+        /* Ячейки таблицы */
+        td {
+            padding: 16px 20px;
+            text-align: center;
+            border-bottom: 1px solid #eef2f5; /* Тонкая разделительная линия */
+            font-size: 16px;
+        }
+
+        /* Эффект при наведении на строку */
+        tr:hover td {
+            background-color: #f8fafd; 
+        }
+
+        /* Красивые ссылки-кнопки */
+        table a {
+            text-decoration: none;
+            color: #2980b9;
+            font-weight: bold;
+            padding: 6px 12px;
+            border-radius: 4px;
+            transition: all 0.2s ease;
+        }
+
+        /* Эффект при наведении на ссылку */
+        table a:hover {
+            background-color: #3a3b3c;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>My projects</h1>
+
+    <!-- Заменили обычный div на класс container -->
+    <div class="container">
+        <table>
+            <thead>
+                <tr>
+                    <th>A</th>
+                    <th>B</th>
+                    <th>C</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><a href="https://www.dior.com/">Site 1</a></td>
+                    <td><a href="https://www.louisvuitton.com/dispatch?srsltid=AfmBOorYqKv0383dMmd3N7acY4ysaxnPW3XzYjgStarZKcRRh1lRI07u">Site 2</a></td>
+                    <td><a href="https://www.chanel.com/ru/">Site 3</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>
